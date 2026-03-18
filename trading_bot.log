@@ -1,0 +1,224 @@
+2026-03-18 19:00:33,959 - ERROR - Order failed: APIError(code=-2014): API-key format invalid.
+2026-03-18 19:00:33,960 - ERROR - Error: APIError(code=-2014): API-key format invalid.
+2026-03-18 19:00:46,764 - ERROR - Order failed: APIError(code=-2014): API-key format invalid.
+2026-03-18 19:00:46,765 - ERROR - Error: APIError(code=-2014): API-key format invalid.
+2026-03-18 19:14:33,808 | INFO | 
+--- ORDER REQUEST ---
+Symbol: TRADINGBOT
+Side: BUY
+Type: STOP_LIMIT
+Quantity: 27856.0
+Price: 2999999999.0
+Stop Price: 276965865.0
+
+2026-03-18 19:14:35,207 | ERROR | ERROR OCCURRED: APIError(code=-2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\Lakshya\OneDrive\trading folder\bot\orders.py", line 36, in place_order
+    order = client.futures_create_order(
+        symbol=symbol,
+    ...<5 lines>...
+        timeInForce="GTC"
+    )
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 7946, in futures_create_order
+    return self._request_futures_api("post", "algoOrder", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+2026-03-18 19:14:35,257 | ERROR | ERROR: APIError(code=-2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\Lakshya\OneDrive\trading folder\cli.py", line 80, in main
+    order = place_order(
+        client,
+    ...<5 lines>...
+        stop_price
+    )
+  File "C:\Users\Lakshya\OneDrive\trading folder\bot\orders.py", line 36, in place_order
+    order = client.futures_create_order(
+        symbol=symbol,
+    ...<5 lines>...
+        timeInForce="GTC"
+    )
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 7946, in futures_create_order
+    return self._request_futures_api("post", "algoOrder", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+2026-03-18 19:15:59,708 | INFO | 
+--- ORDER REQUEST ---
+Symbol: BTCUSTD
+Side: BUY
+Type: MARKET
+Quantity: 12.0
+Price: None
+Stop Price: None
+
+2026-03-18 19:16:01,150 | ERROR | ERROR OCCURRED: APIError(code=-2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\Lakshya\OneDrive\trading folder\bot\orders.py", line 17, in place_order
+    order = client.futures_create_order(
+        symbol=symbol,
+    ...<2 lines>...
+        quantity=quantity
+    )
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+2026-03-18 19:16:01,161 | ERROR | ERROR: APIError(code=-2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\Lakshya\OneDrive\trading folder\cli.py", line 80, in main
+    order = place_order(
+        client,
+    ...<5 lines>...
+        stop_price
+    )
+  File "C:\Users\Lakshya\OneDrive\trading folder\bot\orders.py", line 17, in place_order
+    order = client.futures_create_order(
+        symbol=symbol,
+    ...<2 lines>...
+        quantity=quantity
+    )
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+2026-03-18 19:18:48,547 | INFO | 
+--- ORDER REQUEST ---
+Symbol: $
+Side: BUY
+Type: LIMIT
+Quantity: 12.0
+Price: 323.0
+Stop Price: None
+
+2026-03-18 19:18:50,708 | ERROR | ERROR OCCURRED: APIError(code=-2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\Lakshya\OneDrive\trading folder\bot\orders.py", line 25, in place_order
+    order = client.futures_create_order(
+        symbol=symbol,
+    ...<4 lines>...
+        timeInForce="GTC"
+    )
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+2026-03-18 19:18:50,718 | ERROR | ERROR: APIError(code=-2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\Lakshya\OneDrive\trading folder\cli.py", line 80, in main
+    order = place_order(
+        client,
+    ...<5 lines>...
+        stop_price
+    )
+  File "C:\Users\Lakshya\OneDrive\trading folder\bot\orders.py", line 25, in place_order
+    order = client.futures_create_order(
+        symbol=symbol,
+    ...<4 lines>...
+        timeInForce="GTC"
+    )
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+2026-03-18 19:19:28,035 | INFO | 
+--- ORDER REQUEST ---
+Symbol: $
+Side: BUY
+Type: LIMIT
+Quantity: 32.0
+Price: 32331.0
+Stop Price: None
+
+2026-03-18 19:19:28,412 | ERROR | ERROR OCCURRED: APIError(code=-2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\Lakshya\OneDrive\trading folder\bot\orders.py", line 25, in place_order
+    order = client.futures_create_order(
+        symbol=symbol,
+    ...<4 lines>...
+        timeInForce="GTC"
+    )
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
+2026-03-18 19:19:28,423 | ERROR | ERROR: APIError(code=-2014): API-key format invalid.
+Traceback (most recent call last):
+  File "C:\Users\Lakshya\OneDrive\trading folder\cli.py", line 80, in main
+    order = place_order(
+        client,
+    ...<5 lines>...
+        stop_price
+    )
+  File "C:\Users\Lakshya\OneDrive\trading folder\bot\orders.py", line 25, in place_order
+    order = client.futures_create_order(
+        symbol=symbol,
+    ...<4 lines>...
+        timeInForce="GTC"
+    )
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 7951, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 144, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 107, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Lakshya\AppData\Local\Programs\Python\Python314\Lib\site-packages\binance\client.py", line 116, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2014): API-key format invalid.
